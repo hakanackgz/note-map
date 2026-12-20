@@ -1,0 +1,8 @@
+
+# yukle.ps1: kisisel/hassas dosyalar
+.claude/
+.cursor/
+.vscode/
+*.jks
+.env
+.env.local
